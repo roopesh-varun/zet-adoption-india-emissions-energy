@@ -3,6 +3,8 @@
 Research portfolio | CoEZET, IIT Madras and pManifold | Report, June 2025
 
 ## Source
+[Download the report PDF from this repository's release](https://github.com/roopesh-varun/zet-adoption-india-emissions-energy/releases/tag/report-2025)
+
 CoEZET's post includes the 61-page report:
 [Read the report](https://www.linkedin.com/posts/zet-adoption-in-india-and-its-impact-on-emission-ugcPost-7346131503191371776-4h_w/)
 
