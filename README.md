@@ -11,6 +11,9 @@ CoEZET's post includes the 61-page report:
 ## Overview
 This study explores how adoption of zero-emission trucks in India can affect freight emissions and energy demand. It connects electrification pathways with diesel displacement and the electricity needs of a changing truck fleet.
 
+## Key implications
+The report projects emissions and fuel savings by mid-century under a BET transition. It assumes BETs will be the primary ZET technology for medium- and heavy-duty trucks for some time, and highlights fiscal incentives, specialised products and robust charging as early-stage enablers.
+
 ## Approach
 The report uses historical data from SIAM, Vahan, MoRTH, MoPNG and MoP, alongside stakeholder interviews, to build scenario projections of battery electric truck adoption, emissions, fuel and electricity demand.
 
